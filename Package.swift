@@ -3,15 +3,15 @@
 import PackageDescription
 
 let package = Package(
-    name: "sentencepiece",
+    name: "sentencepiece-lite",
     products: [
-        .library(name: "sentencepiece", targets: ["sentencepiece"]),
+        .library(name: "sentencepiece-lite", targets: ["sentencepiece-lite"]),
     ],
     targets: [
         .binaryTarget(
-            name: "sentencepiece",
-            url: "https://github.com/nathansalaun-sofia/sentencepiece/releases/download/0.2.1-framework/libsentencepiece.xcframework.zip",
-            checksum: "c683555c89037104eed4dc4ecb3517cb8d25e3ac29bb6d4c9bc20973b0bed6a9"
+            name: "sentencepiece-lite",
+            url: "https://github.com/nathansalaun-sofia/sentencepiece/releases/download/0.2.3/libsentencepiece_lite.xcframework.zip",
+            checksum: "99e625cb010eff7752bafbc99049f85db3141c326d4e04496eb5005a45551df4"
         ),
     ]
 )
